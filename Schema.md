@@ -23,6 +23,7 @@
 | `id`               | integer     | not null, primary key          |
 | `title`            | string      |                                |
 | `description`      | text        |                                |
+| `url`              | string      | not null                       |
 | `link_url`         | string      | not null                       |
 | `author_id`        | integer     | not null, indexed, foreign key |
 | `created_at`       | datetime    | not null                       |
