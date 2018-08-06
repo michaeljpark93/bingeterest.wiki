@@ -63,17 +63,46 @@
 * index on `[:binge_id, :board_id], unique: true`
 * index on `:board_id, unique: true`
 
-## `comments`
+## `follows`
 
 | column name        | data type   | details                        |
 | :----------------- | :---------: | :----------------------------- |
 | `id`               | integer     | not null, primary key          |
 | `user_id`          | integer     | not null, indexed, foreign key |
-| `binge_id`         | integer     | not null, indexed, foreign key |
+| `follower_id`      | integer     | not null, indexed, foreign key |
 | `created_at`       | datetime    | not null                       |
 | `updated_at`       | datetime    | not null                       |
 
 * `user_id` references `users`
-* `binge_id` references `binges`
-* index on `[:binge_id, :user_id], unique: true`
+* `follower_id` references `users`
+* index on `[:follower_id, :user_id], unique: true`
 * index on `:user_id, unique: true`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ## `collections`
+
+| column name        | data type   | details                        |
+| :----------------- | :---------: | :----------------------------- |
+| `id`               | integer     | not null, primary key          |
+| `category`         | string      | not null, indexed              |
+| `board_id`         | integer     | not null, indexed, foreign key |
+| `binge_id`         | integer     | not null, indexed, foreign key |
+| `created_at`       | datetime    | not null                       |
+| `updated_at`       | datetime    | not null                       |
+
+* `board_id` references `boards`
+* `binge_id` references `binges`
+* index on `[:binge_id, :board_id], unique: true`
+* index on `:board_id, unique: true` -->
