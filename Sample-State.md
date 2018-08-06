@@ -37,11 +37,11 @@
         binge_id: 12
       }
     },
-    comments: {
+    followers: {
       2: {
         id: 2,
         user_id: 5,
-        binge_id: 23
+        follower_id: 4
       }
     }
   },
