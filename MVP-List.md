@@ -1,4 +1,4 @@
-# Minimal Viable Product(MVP) List
+# Minimum Viable Product (MVP) List
 
 Bingeterest is a full-stack web application built with Rails and React/Redux - inspired by Pinterest. Users can discover and share any the of the binge-worthy ideas they have created or come across with their friends and followers.
 
@@ -21,8 +21,10 @@ Users will be able to search by keywords to find relevant binges and boards.
 
 ### 7. Production README (08/17/2018)
 
-### Private Boards (bonus)
-Private boards will only be available to the user and can be used to keep a separate list of bingeworthy ideas for your personal enjoyment.
+### Bonus
 
-### Likes (bonus)
-Likes allow users to interact with other bingers boards and pins to give some support to their fellow users.
+* Private Boards
+  * Private boards will only be available to the user and can be used to keep a separate list of bingeworthy ideas for your personal enjoyment.
+
+* Likes
+  * Likes allow users to interact with other bingers boards and pins to give some support to their fellow users.
