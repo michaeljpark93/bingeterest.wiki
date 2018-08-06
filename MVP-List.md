@@ -7,7 +7,7 @@ Bingeterest is a full-stack web application built with Rails and React/Redux - i
 ### 2. New account creation, login, and guest/demo login (08/09/2018)
 Users will have the ability to sign up, sign in and logout. Users will have to be logged in in order to access and create their own profile and personalize their account as they see fit. A demo/guest login will be available for those interested in becoming a fellow binger.
 
-### 3. Boards and Pins (08/10/2018)
+### 3. Boards and Binges (08/10/2018)
 Board and pins are ways for individuals to track and post their creative ideas or content. Boards can be used to organize ideas and share what bingeteresting things are happening with a users friends.
 
 ### 4. Follows (08/13/2018)
