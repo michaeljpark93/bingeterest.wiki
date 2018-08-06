@@ -2,20 +2,27 @@
 
 Bingeterest is a full-stack web application built with Rails and React/Redux - inspired by Pinterest. Users can discover and share any the of the binge-worthy ideas they have created or come across with their friends and followers.
 
-## Profile
-Users will have the ability to access and create their own profile and personalize their account as they see fit. A demo/guest login will be available for those interested in becoming a fellow binger.
+### 1. Hosting on Heroku (08/07/2018)
 
-## Boards and Pins
+### 2. New account creation, login, and guest/demo login (08/09/2018)
+Users will have the ability to sign up, sign in and logout. Users will have to be logged in in order to access and create their own profile and personalize their account as they see fit. A demo/guest login will be available for those interested in becoming a fellow binger.
+
+### 3. Boards and Pins (08/10/2018)
 Board and pins are ways for individuals to track and post their creative ideas or content. Boards can be used to organize ideas and share what bingeteresting things are happening with a users friends.
 
-## Follows
+### 4. Follows (08/13/2018)
 The follow feature allows you to track your fellow bingers activities and borrow any of their creative concepts.
 
-## Discover feed
+### 5. Discover feed (08/15/2018)
 Discover is the base navigation page with an infinite scrolling of great content for you to explore.
 
-## Private Boards (bonus)
+### 6. Search Binges and Boards (8/17/2018)
+Users will be able to search by keywords to find relevant binges and boards.
+
+### 7. Production README (08/17/2018)
+
+### Private Boards (bonus)
 Private boards will only be available to the user and can be used to keep a separate list of bingeworthy ideas for your personal enjoyment.
 
-## Likes (bonus)
-Likes allow users to interact with other bingers boards and pins to give some support to their fellow users. 
+### Likes (bonus)
+Likes allow users to interact with other bingers boards and pins to give some support to their fellow users.
