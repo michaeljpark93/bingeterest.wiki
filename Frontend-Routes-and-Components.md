@@ -26,11 +26,11 @@ The following routes, defined in App, will render components between `NavBar` an
     * `BingeIndexItem`
 * `/binges/new`
   * `BingeForm`
-* `/Binge/:BingeId`
+* `/binges/:bingeId`
   * `BingeShow`
-* `/Board/:BoardId`
+* `/boards/:boardId`
   * `BoardShow`
-* `/binge/:bingeId/edit`
+* `/binges/:bingeId/edit`
   * `BingeForm`
-* `/board/:boardId/edit`
+* `/boards/:boardId/edit`
   * `BoardForm`
