@@ -1,7 +1,7 @@
 Welcome to the bingeterest wiki!
 
 # Bingeterest Design Documents
-bingeterest live (coming soon)
+bingeterest live (https://bingeterest1.herokuapp.com/#/)
 
 * [Backend Routes](https://github.com/michaeljpark93/bingeterest/wiki/Backend-Routes)
 * [Frontend Routes and Components](https://github.com/michaeljpark93/bingeterest/wiki/Frontend-Routes-and-Components)
