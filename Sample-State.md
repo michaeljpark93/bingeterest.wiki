@@ -50,7 +50,7 @@
   },
   errors: {
     session: [],
-    pins: [],
+    binges: [],
     boards: []
   },
   session: { currentUserId: 1 }
