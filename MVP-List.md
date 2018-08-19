@@ -14,19 +14,22 @@ Bingeterest is a full-stack web application built with Rails and React/Redux - i
 * Users can view existing public boards and binges
 * Logged in users can edit or destroy their boards and binges
 
-### 4. Follows (08/13/2018)
-* Users can follow fellow bingers activities
-* Users can borrow any of their creative content to add to their own bingeteresting collections
-
-### 5. Discover feed (08/15/2018)
+### 4. Discover feed (08/12/2018)
 * Discover provides an avenue to infinitely binge on bingeworthy content
 
-### 6. Search Binges and Boards (8/17/2018)
-* Users will be able to search by keywords to find relevant binges and boards
+### 5. User Profiles (08/15/2018)
+* Users can update and delete their profiles
+* Users can view other bingers profiles
+
+### 6. Follows (08/17/2018)
+* Users can follow fellow bingers activities
+* Users can borrow any of their creative content to add to their own bingeteresting collections
 
 ### 7. Production README (08/17/2018)
 ---
 ### Bonus
+* Search Binges and Boards (8/17/2018)
+  * Users will be able to search by keywords to find relevant binges and boards
 * Private Boards
   * Private boards will only be available to the user and can be used to keep a separate list of bingeworthy ideas
 * Likes
