@@ -28,7 +28,7 @@ Bingeterest is a full-stack web application built with Rails and React/Redux - i
 ### 7. Production README (08/17/2018)
 ---
 ### Bonus
-* Search Binges and Boards (8/17/2018)
+* Search Binges and Boards
   * Users will be able to search by keywords to find relevant binges and boards
 * Private Boards
   * Private boards will only be available to the user and can be used to keep a separate list of bingeworthy ideas
